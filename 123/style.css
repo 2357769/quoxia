@@ -1,0 +1,15 @@
+body {
+    background-color:black;
+    color:red;
+}
+a{
+    color:red;
+}
+#content {
+    width: 90vw;
+    margin: auto;
+}
+iframe {
+    width: 100%;
+    border: inset red;
+}

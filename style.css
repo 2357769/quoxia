@@ -1,0 +1,35 @@
+:root {
+    /* backgrounds */
+    --main-bg-color: gray;
+    --content-bg-color: white;
+    --content-border-color: black;
+    /* end backgrounds */
+
+    /* text colors */
+    --content-text-color: black;
+    --footer-text-color: gray;
+    /* end text colors */
+}
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 90vh; /* Full viewport height */
+    margin: 0;
+    padding: 20px;
+    background-color: var(--main-bg-color);
+    color: var(--content-text-color);
+}
+footer {
+    text-align: center;
+    color: var(--footer-text-color);
+    display: flex;
+    justify-content: center;
+}
+#content {
+    width: 85vw;
+    padding:8px;
+    margin: auto;
+    text-align: left;
+    background-color: var(--content-bg-color);
+    border: var(--content-border-color) double;
+}
